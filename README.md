@@ -35,6 +35,6 @@ Design and simulate a 4-bit Arithmetic Logic Unit (ALU) using Verilog HDL.
 5. Save a screenshot as waveform.png in the waveform folder.
 
 ## Author
-Name: ____________________
+Name: Akilandeshwari S
 Internship: Altrion VLSI
 Week: 2
